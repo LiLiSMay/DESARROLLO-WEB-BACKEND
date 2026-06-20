@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desarrollo web backend - HotChicken</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f6f9;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #d35400;
+            border-bottom: 2px solid #e67e22;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        h2 {
+            color: #34495e;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+        h3 {
+            color: #2c3e50;
+            font-size: 1.1rem;
+            margin-top: 25px;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+        .info-panel {
+            background-color: #eef2f7;
+            padding: 20px;
+            border-left: 5px solid #e67e22;
+            border-radius: 4px;
+            margin-bottom: 25px;
+        }
+        .info-item {
+            margin-bottom: 10px;
+        }
+        .info-item strong {
+            color: #2c3e50;
+        }
+        .intro-text {
+            background-color: #fffaf0;
+            padding: 15px;
+            border: 1px dashed #f39c12;
+            border-radius: 5px;
+            text-align: justify;
+            font-style: italic;
+        }
+        .credentials-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            margin-bottom: 25px;
+        }
+        .credentials-table th, .credentials-table td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        .credentials-table th {
+            background-color: #f8f9fa;
+            color: #2c3e50;
+        }
+        .actions-container {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+            text-align: center;
+        }
+        .btn-deploy {
+            background-color: #27ae60;
+            color: #fff;
+        }
+        .btn-deploy:hover {
+            background-color: #219653;
+        }
+        .btn-github {
+            background-color: #24292e;
+            color: #fff;
+        }
+        .btn-github:hover {
+            background-color: #444;
+        }
+        .badge {
+            background-color: #7f8c8d;
+            color: white;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Proyecto: Sistema HotChicken - Gestion de comandas y ventas</h1>
+        <h2>Repositorio Oficial de Desarrollo</h2>
+
+        <!-- Panel de Datos Institucionales -->
+        <div class="info-panel">
+            <div class="info-item">
+                <strong>Estudiante:</strong> Maya Salome Machaca Arcani
+            </div>
+            <div class="info-item">
+                <strong>Materia:</strong> Desarrollo Web Backend
+            </div>
+            <div class="info-item">
+                <strong>Plataforma:</strong> GitHub
+            </div>
+        </div>
+
+        <h3>Descripción del Proyecto</h3>
+        <p class="intro-text">
+            "Mi proyecto es HotChicken, un sistema de gestión de comandas y control de ventas para un restaurante de pollo. El objetivo es digitalizar el proceso completo: desde que el mesero toma el pedido, lo envía a cocina, hasta que el cajero cobra y el administrador ve los reportes de ventas. El sistema maneja 4 roles de usuario: Administrador, Mesero, Cocinero y Cajero. Cabe decir que el administrador Ocupa los roles de cocinero, cajero y admin, ya que así lo pidieron los dueños del negocio."
+        </p>
+
+        <!-- Credenciales de Acceso -->
+        <h3>Acceso al Sistema (Demostración)</h3>
+        <table class="credentials-table">
+            <thead>
+                <tr>
+                    <th>Rol de Usuario</th>
+                    <th>Usuario</th>
+                    <th>Contraseña</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Mesero</strong></td>
+                    <td><code>salo01</code></td>
+                    <td><code>salome123</code></td>
+                </tr>
+                <tr>
+                    <td><strong>Administrador</strong> <span class="badge">Multi-rol</span></td>
+                    <td><code>admin1</code></td>
+                    <td><code>admin123</code></td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="actions-container">
+            <!-- REEMPLAZA EL ENLACE DE ABAJO POR LA URL DE TU PROYECTO DESPLEGADO -->
+            <a href="https://unique-bienenstitch-4e9d2d.netlify.app/" class="btn btn-deploy" target="_blank" rel="noopener noreferrer">
+                Ir a la App en Vivo (Deploy)
+            </a>
+            
+            <a href="https://github.com/LiLiSMay/hotchicken-app.git" class="btn btn-github" target="_blank" rel="noopener noreferrer">
+                📂 Ver Código en GitHub
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
